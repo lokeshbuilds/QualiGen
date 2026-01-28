@@ -1,0 +1,29 @@
+{
+  "name": "qualigen",
+  "version": "1.0.0",
+  "description": "",
+  "main": "gemini.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "generate": "node launchRecorder.js && node gemini.js"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^11.3.0",
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.13.4",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "dotenv": "^17.2.3",
+    "figlet": "^1.10.0",
+    "gherkin": "^9.0.0",
+    "inquirer": "^13.2.1",
+    "playwright": "^1.58.0"
+  },
+  "bin": {
+    "QualiGen": "cli.js"
+  }
+}
